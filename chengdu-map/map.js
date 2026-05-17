@@ -2,8 +2,8 @@
 // 把东京坐标换成成都坐标，缩放级别改成12看全市
 const map = L.map('map').setView([30.6598, 104.0633], 12);
 
-L.tileLayer('https://tiles.stadiamaps.com/tiles/alidade_smooth_dark/{z}/{x}/{y}{r}.png', {
-  attribution: '© Stadia Maps © OpenMapTiles © OpenStreetMap',
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '© OpenStreetMap contributors',
   maxZoom: 19
 }).addTo(map);
 
