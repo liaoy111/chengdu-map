@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>成都景点地图</title>
+
+  <!-- 引入 Leaflet 地图库的样式文件 -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <!-- 引入我们自己写的样式文件 -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  
+  <!-- 顶部筛选栏 -->
+  <div id="toolbar">
+    <button onclick="setFilter(null)">全部</button>
+    <button onclick="setFilter('sight')">景点</button>
+    <button onclick="setFilter('food')">美食</button>
+    <button onclick="setFilter('shop')">购物</button>
+    <button onclick="setFilter('nature')">自然</button>
+    <button onclick="setFilter('culture')">文化</button>
+  </div>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="map.js"></script>
+
+
+
+</body>
+</html>

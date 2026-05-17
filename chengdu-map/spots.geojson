@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0617, 30.6624] },
+      "properties": { "name": "宽窄巷子", "cat": "sight", "desc": "成都最具代表性的历史街区，清代古建筑群。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0442, 30.6442] },
+      "properties": { "name": "武侯祠", "cat": "sight", "desc": "纪念诸葛亮的祠庙，三国文化圣地。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0600, 30.6741] },
+      "properties": { "name": "杜甫草堂", "cat": "sight", "desc": "诗圣杜甫流寓成都时的居所，国家重点文物保护单位。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0811, 30.6572] },
+      "properties": { "name": "天府广场", "cat": "sight", "desc": "成都市中心标志性广场，周边有博物馆和美术馆。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0736, 30.6591] },
+      "properties": { "name": "春熙路", "cat": "shop", "desc": "成都最繁华的商业步行街，潮流品牌聚集地。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0800, 30.6567] },
+      "properties": { "name": "太古里", "cat": "shop", "desc": "开放式潮流购物街区，紧邻大慈寺，文艺与时尚并存。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0453, 30.6438] },
+      "properties": { "name": "锦里古街", "cat": "shop", "desc": "紧邻武侯祠的仿古商业街，小吃与手工艺品聚集。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0731, 30.6681] },
+      "properties": { "name": "玉林串串香", "cat": "food", "desc": "成都本地人最爱的串串香老店，地道川味。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0656, 30.6600] },
+      "properties": { "name": "龙抄手", "cat": "food", "desc": "成都著名老字号，以抄手和川菜闻名全国。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0625, 30.6573] },
+      "properties": { "name": "夫妻肺片发源地", "cat": "food", "desc": "夫妻肺片的发源地，经典成都凉菜代表。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0858, 30.7282] },
+      "properties": { "name": "成都大熊猫繁育研究基地", "cat": "nature", "desc": "全球最重要的大熊猫保护研究机构，可近距离观看熊猫。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [103.5718, 30.8997] },
+      "properties": { "name": "青城山", "cat": "nature", "desc": "道教名山，世界文化遗产，山清水秀风景绝美。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0432, 30.6600] },
+      "properties": { "name": "浣花溪公园", "cat": "nature", "desc": "成都最大的开放式城市公园，环境清幽适合散步。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0669, 30.6525] },
+      "properties": { "name": "四川博物院", "cat": "sight", "desc": "西南地区规模最大的综合性博物馆，馆藏超过26万件。" }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [104.0722, 30.6352] },
+      "properties": { "name": "东郊记忆", "cat": "culture", "desc": "工业遗址改造的文创园区，音乐演出和艺术展览集中地。" }
+    }
+  ]
+}
